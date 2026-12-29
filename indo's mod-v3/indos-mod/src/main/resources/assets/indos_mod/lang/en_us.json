@@ -1,0 +1,12 @@
+{
+  "category.indos_mod.keys": "Indo's Mod // indominrex",
+  "key.indos_mod.open_menu": "Open Indo's Mod Menu",
+  "key.indos_mod.toggle_chat": "Toggle Stream Chat Overlay",
+  "key.indos_mod.toggle_giveaway_hud": "Toggle Giveaway HUD",
+  "key.indos_mod.start_giveaway": "Start / Open Giveaway Game",
+  "key.indos_mod.end_giveaway": "End Giveaway & Pick Winner",
+  "key.indos_mod.test_cutscene": "Trigger Test Cutscene",
+  "key.indos_mod.skip_cutscene": "Skip Active Cutscene",
+  "key.indos_mod.mute_fx": "Mute / Unmute All FX",
+  "key.indos_mod.flip_leaderboard": "Flip History Leaderboard"
+}
